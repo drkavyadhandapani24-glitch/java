@@ -1,0 +1,10 @@
+//Write a java program to print two words in double quotes
+import java.util.Scanner;
+    public class Main16 {
+public static void main(String[]args){
+Scanner sc=new Scanner(System.in);
+String ab=sc.nextLine();
+System.out.println("\"Hello World\"");
+sc.close();
+}
+}
